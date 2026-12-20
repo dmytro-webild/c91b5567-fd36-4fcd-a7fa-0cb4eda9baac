@@ -51,24 +51,24 @@ export default function HomePage() {
             {
               title: "Objects",
               description: "Vases, bowls and weights in small runs of fifty.",
-              imageSrc: "photo://hand cast amber glass vase on dark stone table",
-              imageAlt: "Hand cast amber glass vase on dark stone table",
+              imageSrc: "https://img.b2bpic.net/free-photo/preparing-sake-japanese-beverage_23-2150158656.jpg",
+              imageAlt: "Preparing sake japanese beverage",
               href: "#pricing",
               linkText: "View piece"
             },
             {
               title: "Lighting",
               description: "Cast glass shades that colour a room from inside.",
-              imageSrc: "photo://hand blown glass pendant lamp fixture",
-              imageAlt: "Hand blown glass pendant lamp fixture",
+              imageSrc: "https://img.b2bpic.net/free-photo/3d-modern-lamp-design-with-lighting_23-2151047517.jpg",
+              imageAlt: "3d modern lamp design with lighting",
               href: "#pricing",
               linkText: "View piece"
             },
             {
               title: "Commissions",
               description: "One piece, made for one space, from the first sketch.",
-              imageSrc: "photo://textured architectural cast glass panel",
-              imageAlt: "Textured architectural cast glass panel",
+              imageSrc: "https://img.b2bpic.net/free-photo/detail-shot-high-rise-buildings-modern-city_1359-829.jpg",
+              imageAlt: "detail shot of high-rise buildings in modern city",
               href: "#pricing",
               linkText: "Inquire"
             }
@@ -140,22 +140,22 @@ export default function HomePage() {
               quote: "The vase catches the morning light and throws it across the whole room. Guests always ask about it.",
               name: "Ines Rocha",
               role: "Collector",
-              imageSrc: "photo://portrait of young interior designer woman",
-              imageAlt: "Ines Rocha portrait"
+              imageSrc: "https://img.b2bpic.net/free-photo/young-fashion-designer-working-her-workshop-alone_23-2148877349.jpg",
+              imageAlt: "Young fashion designer working in her workshop alone"
             },
             {
               quote: "They cast forty shades for our lobby and every one matched the sample to the hair.",
               name: "Jonas Reid",
               role: "Architect",
-              imageSrc: "photo://portrait of male architect smiling",
-              imageAlt: "Jonas Reid portrait"
+              imageSrc: "https://img.b2bpic.net/free-photo/man-with-blueprint-copy-space_23-2148269819.jpg",
+              imageAlt: "Man with blueprint and copy space"
             },
             {
               quote: "Patient, precise and honest about what glass can and cannot do. We will work with them again.",
               name: "Mara Voss",
               role: "Interior designer",
-              imageSrc: "photo://portrait of female architect in office",
-              imageAlt: "Mara Voss portrait"
+              imageSrc: "https://img.b2bpic.net/free-photo/professional-services-young-creative-woman_329181-11595.jpg",
+              imageAlt: "Professional services of young but creative woman"
             }
           ]}
         />
@@ -216,8 +216,8 @@ export default function HomePage() {
           ]}
           buttonText="Send Inquiry"
           successText="Thank you. We will review your message and reply promptly."
-          imageSrc="photo://glass blowing studio craftsman working"
-          imageAlt="Glass craftsman working in studio"
+          imageSrc="https://img.b2bpic.net/free-photo/laptop-screen-showing-interface-music-program-working-with-sound_169016-21013.jpg"
+          imageAlt="glass blowing studio craftsman working"
           sendingText="Sending message..."
           errorText="Could not send message. Please try again."
         />

@@ -25,7 +25,7 @@ export default function HomePage() {
         <HeroGlassCube
           titleLines={[
             {
-              text: "Cinematic beats"
+              text: "High Quality beats"
             },
             {
               text: "for producers"
@@ -170,7 +170,7 @@ export default function HomePage() {
               imageAlt: "Side view man working in studio"
             },
             {
-              quote: "The warmth and punch in these cinematic beats are unmatched. Having full stem access makes vocal arrangement seamless.",
+              quote: "The warmth and punch in these High Quality beats are unmatched. Having full stem access makes vocal arrangement seamless.",
               name: "Jessica Turner",
               role: "Vocalist",
               imageSrc: "https://img.b2bpic.net/free-photo/pretty-female-singer-listening-sound-headphones-happily-recording-new-song-professional-recording-studio_574295-1755.jpg",

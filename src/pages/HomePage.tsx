@@ -10,11 +10,13 @@ import LoaderGlowRise from "@/components/loaders/LoaderGlowRise";
 export default function HomePage() {
   return (
     <>
-      <FacetGlowBackdrop />
+      <FacetGlowBackdrop
+
+      />
 
       <LoaderGlowRise
         wordmark={[
-          "LISBON GLASS"
+          "KAYONGO BEATZ"
         ]}
         introDelay={1.3}
       />
@@ -23,20 +25,20 @@ export default function HomePage() {
         <HeroGlassCube
           titleLines={[
             {
-              text: "Objects for rooms"
+              text: "Cinematic beats"
             },
             {
-              text: "that are lived in."
+              text: "for producers"
             }
           ]}
           primaryButton={{
-            text: "View objects",
+            text: "Explore Beats",
             href: "#services"
           }}
-          tag="Hand-cast glass"
-          statement="Small runs, heavy glass, quiet form."
-          label="Lisbon studio"
-          description="We design and cast glass objects in our Lisbon studio. Small runs, solid weight, made to last."
+          tag="Premium Beats"
+          statement="Cinematic audio for visionary artists."
+          label="Kayongo Beatz"
+          description="Exclusive instrumental tracks crafted for recording artists and video creators."
           shape="ring"
           introDelay={1.3}
         />
@@ -44,33 +46,41 @@ export default function HomePage() {
 
       <div id="services" data-webild-section="ServicesGlassFacets" data-webild-section-id="ServicesGlassFacets-1" data-section="services">
         <ServicesGlassFacets
-          tag="STUDIO COLLECTION"
-          title="What we make"
-          description="Objects, editions and commissions, all cast and finished in our own studio."
+          tag="NEW RELEASES"
+          title="Curated Sound Design"
+          description="Discover fresh, high-demand beats added daily to our collection."
           items={[
             {
-              title: "Objects",
-              description: "Vases, bowls and weights in small runs of fifty.",
-              imageSrc: "https://img.b2bpic.net/free-photo/preparing-sake-japanese-beverage_23-2150158656.jpg",
-              imageAlt: "Preparing sake japanese beverage",
+              title: "Midnight City",
+              description: "Dark trap, 140 BPM, Key: F Minor",
+              imageSrc: "https://img.b2bpic.net/free-photo/laptop-screen-showing-interface-music-program-working-with-sound_169016-21013.jpg",
+              imageAlt: "Laptop screen showing the interface of a music program working with sound",
               href: "#pricing",
-              linkText: "View piece"
+              linkText: "Explore License"
             },
             {
-              title: "Lighting",
-              description: "Cast glass shades that colour a room from inside.",
-              imageSrc: "https://img.b2bpic.net/free-photo/3d-modern-lamp-design-with-lighting_23-2151047517.jpg",
-              imageAlt: "3d modern lamp design with lighting",
+              title: "Golden Hour",
+              description: "Lo-fi soulful, 90 BPM, Key: C# Major",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-music-production-set-midi-mixer-control-piano-keyboard-tablet-laptop-black-dj-headphones-with-leather-earpad_346278-202.jpg",
+              imageAlt: "Top view of music production set midi mixer control, piano keyboard, tablet, laptop and black dj headphones with leather earpad",
               href: "#pricing",
-              linkText: "View piece"
+              linkText: "Explore License"
             },
             {
-              title: "Commissions",
-              description: "One piece, made for one space, from the first sketch.",
-              imageSrc: "https://img.b2bpic.net/free-photo/detail-shot-high-rise-buildings-modern-city_1359-829.jpg",
-              imageAlt: "detail shot of high-rise buildings in modern city",
+              title: "Neon Pulse",
+              description: "Hyperpop, 160 BPM, Key: A Minor",
+              imageSrc: "https://img.b2bpic.net/free-photo/electronic-musical-instrument-audio-mixer-sound-equalizer-analog-modular-synthesizer_1381-4.jpg",
+              imageAlt: "Electronic musical instrument or audio mixer or sound equalizer (analog modular synthesizer)",
               href: "#pricing",
-              linkText: "Inquire"
+              linkText: "Explore License"
+            },
+            {
+              title: "Deep Ocean",
+              description: "Ambient drift, 85 BPM, Key: Eb Minor",
+              imageSrc: "https://img.b2bpic.net/free-photo/cozy-loft-style-illuminated-apartment-with-modern-home-office_482257-126413.jpg",
+              imageAlt: "Cozy loft style illuminated apartment with a modern home office",
+              href: "#pricing",
+              linkText: "Explore License"
             }
           ]}
         />
@@ -78,52 +88,54 @@ export default function HomePage() {
 
       <div id="pricing" data-webild-section="PricingGlassColumns" data-webild-section-id="PricingGlassColumns-1" data-section="pricing">
         <PricingGlassColumns
-          tag="EDITIONS & PRICING"
-          title="Studio Editions"
-          description="Limited runs and custom glass pieces crafted in our Lisbon studio."
+          tag="LICENSING OPTIONS"
+          title="Transparent Licensing"
+          description="Select the ideal beat license for your production needs."
           items={[
             {
-              title: "Single object",
-              price: "€480",
-              period: "from, per piece",
-              description: "A piece from the current collection.",
+              title: "Non-Exclusive",
+              price: "$150",
+              period: "",
+              description: "Basic license suited for independent music producers and recording artists.",
               features: [
-                "Choice of 38 colours",
-                "Signed and numbered",
-                "Ships in two weeks"
+                "MP3 & WAV files",
+                "Standard commercial rights",
+                "Personal project usage"
               ],
               button: {
-                text: "Shop objects",
+                text: "Inquire License",
                 href: "#contact"
               }
             },
             {
-              title: "Studio edition",
-              price: "€1,200",
-              period: "set of three",
-              description: "Matching cast pieces created in small runs.",
+              title: "Exclusive",
+              price: "$500",
+              period: "",
+              description: "Professional license featuring stem audio files and unlimited commercial reach.",
               features: [
-                "Custom colour palette",
-                "Numbered certificate",
-                "Fitted wooden crate"
+                "Stems included",
+                "Unlimited commercial reach",
+                "Royalty-free status",
+                "Signed agreement"
               ],
               button: {
-                text: "Order edition",
+                text: "Inquire License",
                 href: "#contact"
               }
             },
             {
-              title: "Architectural commission",
-              price: "Custom",
-              period: "per project",
-              description: "Bespoke glass installation created for your space.",
+              title: "Full Buyout",
+              price: "$1,500",
+              period: "",
+              description: "Elite tier granting complete master ownership and exclusive global rights.",
               features: [
-                "Full studio consultation",
-                "Custom mould casting",
-                "On-site installation support"
+                "Complete master ownership",
+                "Exclusive global rights",
+                "Priority support",
+                "Full legal documentation"
               ],
               button: {
-                text: "Inquire commission",
+                text: "Inquire License",
                 href: "#contact"
               }
             }
@@ -133,29 +145,36 @@ export default function HomePage() {
 
       <div id="testimonial" data-webild-section="TestimonialGlassQuotes" data-webild-section-id="TestimonialGlassQuotes-1" data-section="testimonial">
         <TestimonialGlassQuotes
-          tag="KIND WORDS"
-          title="Collector & Architect Reviews"
+          tag="PRODUCER VOICES"
+          title="Trusted by Artists and Film Composers"
           items={[
             {
-              quote: "The vase catches the morning light and throws it across the whole room. Guests always ask about it.",
-              name: "Ines Rocha",
-              role: "Collector",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-fashion-designer-working-her-workshop-alone_23-2148877349.jpg",
-              imageAlt: "Young fashion designer working in her workshop alone"
+              quote: "AuraBeats is my go-to. The sonic clarity makes mixing so much easier, and the variety is perfect for my sound.",
+              name: "Jordan S.",
+              role: "Recording Artist",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-man-playing-drums-wearing-headphones_23-2148366436.jpg",
+              imageAlt: "Side view man playing drums and wearing headphones"
             },
             {
-              quote: "They cast forty shades for our lobby and every one matched the sample to the hair.",
-              name: "Jonas Reid",
-              role: "Architect",
-              imageSrc: "https://img.b2bpic.net/free-photo/man-with-blueprint-copy-space_23-2148269819.jpg",
-              imageAlt: "Man with blueprint and copy space"
+              quote: "The licensing process is effortless and clear. Every track comes with studio-ready stems that instantly elevate my film score projects.",
+              name: "Abigail Morales",
+              role: "Film Composer",
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-beautiful-woman-posing-with-headphones_158595-3890.jpg",
+              imageAlt: "Portrait beautiful woman posing with headphones"
             },
             {
-              quote: "Patient, precise and honest about what glass can and cannot do. We will work with them again.",
-              name: "Mara Voss",
-              role: "Interior designer",
-              imageSrc: "https://img.b2bpic.net/free-photo/professional-services-young-creative-woman_329181-11595.jpg",
-              imageAlt: "Professional services of young but creative woman"
+              quote: "Finding high quality beats with distinct mood tags saved me hours during production. The exclusive stems are completely top tier.",
+              name: "Kevin Fletcher",
+              role: "Music Producer",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-man-working-studio_23-2150232120.jpg",
+              imageAlt: "Side view man working in studio"
+            },
+            {
+              quote: "The warmth and punch in these cinematic beats are unmatched. Having full stem access makes vocal arrangement seamless.",
+              name: "Jessica Turner",
+              role: "Vocalist",
+              imageSrc: "https://img.b2bpic.net/free-photo/pretty-female-singer-listening-sound-headphones-happily-recording-new-song-professional-recording-studio_574295-1755.jpg",
+              imageAlt: "Pretty female singer listening sound in headphones happily recording new song in professional recording studio"
             }
           ]}
         />
@@ -163,29 +182,29 @@ export default function HomePage() {
 
       <div id="faq" data-webild-section="FaqCrossAccordion" data-webild-section-id="FaqCrossAccordion-1" data-section="faq">
         <FaqCrossAccordion
-          tag="QUESTIONS"
+          tag="HELP CENTER"
           title="Frequently Asked Questions"
-          description="Anything else, write to us and a maker will answer within two days."
+          description="Everything you need to know about purchasing and licensing."
           items={[
             {
-              title: "How long does an order take?",
-              description: "Pieces from the collection ship in about two weeks. Editions and commissions take eight to twelve weeks, depending on the mould."
+              title: "How do I receive my beats?",
+              description: "Files are delivered instantly after payment."
             },
             {
-              title: "Can I choose my own colour?",
-              description: "Yes. Pick from the 38 colours in our library, or we can mix a new one for editions of twenty pieces or more."
+              title: "Can I upgrade my license?",
+              description: "Contact us to upgrade to an exclusive license."
             },
             {
-              title: "Is every piece the same?",
-              description: "No two are identical. Small bubbles and shifts in tone are part of hand-cast glass and are never treated as flaws."
+              title: "What formats are provided?",
+              description: "Standard formats include WAV and MP3."
             },
             {
-              title: "How do you ship glass?",
-              description: "Every piece travels in a fitted crate with full insurance. If anything arrives damaged, we cast it again."
+              title: "Can I use beats for free?",
+              description: "Check our free-download section for usage terms."
             },
             {
-              title: "Can I visit the studio?",
-              description: "We open the studio on the first Saturday of each month. Book a slot and you can watch a pour."
+              title: "What license options do you offer?",
+              description: "We offer Non-Exclusive ($150), Exclusive ($500), and Buyout ($1,500) options with signed agreements."
             }
           ]}
         />
@@ -193,7 +212,7 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactGlassForm" data-webild-section-id="ContactGlassForm-1" data-section="contact">
         <ContactGlassForm
-          title="Studio Inquiries"
+          title="Custom Beat Inquiries"
           fields={[
             {
               name: "name",
@@ -211,13 +230,13 @@ export default function HomePage() {
               name: "message",
               label: "Project Details",
               type: "textarea",
-              placeholder: "Describe your project or commission request"
+              placeholder: "Describe your beat project or inquiry"
             }
           ]}
           buttonText="Send Inquiry"
           successText="Thank you. We will review your message and reply promptly."
-          imageSrc="https://img.b2bpic.net/free-photo/laptop-screen-showing-interface-music-program-working-with-sound_169016-21013.jpg"
-          imageAlt="glass blowing studio craftsman working"
+          imageSrc="https://img.b2bpic.net/free-photo/sound-engineer-adjusting-mixer-knobs-nightclub-generated-by-ai_188544-38060.jpg"
+          imageAlt="Sound engineer adjusting mixer knobs in nightclub generated by AI"
           sendingText="Sending message..."
           errorText="Could not send message. Please try again."
         />

@@ -7,18 +7,18 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="glass" data-pattern="grain">
       <header data-webild-section="Header">
         <NavbarCrossMark
-          brand="KAYONGO BEATZ"
+          brand="LISBON GLASS"
           navItems={[
             {
-              name: "Beats",
+              name: "Objects",
               href: "#home"
             },
             {
-              name: "Collections",
+              name: "Collection",
               href: "#services"
             },
             {
-              name: "Licensing",
+              name: "Editions",
               href: "#pricing"
             },
             {
@@ -37,39 +37,35 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterGlowWordmark
-          brand="KAYONGO BEATZ"
-          note="High-quality, cinematic music beats and sound kits crafted for modern producers and recording artists."
+          brand="LISBON GLASS"
+          note="Hand-cast glass objects, made in small runs in our Lisbon studio."
           columns={[
             {
-              title: "Catalog",
+              title: "Studio",
               links: [
                 {
-                  text: "Featured Beats",
-                  href: "#home"
-                },
-                {
-                  text: "Curated Collections",
+                  text: "Collection",
                   href: "#services"
                 },
                 {
-                  text: "License Options",
+                  text: "Editions & Pricing",
                   href: "#pricing"
+                },
+                {
+                  text: "Kind Words",
+                  href: "#testimonial"
                 }
               ]
             },
             {
-              title: "Support",
+              title: "Information",
               links: [
                 {
-                  text: "Producer Reviews",
-                  href: "#testimonial"
-                },
-                {
-                  text: "Licensing FAQ",
+                  text: "FAQ",
                   href: "#faq"
                 },
                 {
-                  text: "Direct Inquiry",
+                  text: "Studio Inquiries",
                   href: "#contact"
                 }
               ]
@@ -82,16 +78,16 @@ export default function Layout() {
                   href: "#contact"
                 },
                 {
-                  text: "Send a Message",
-                  href: "#contact"
+                  text: "Visit studio",
+                  href: "#faq"
                 }
               ]
             }
           ]}
-          copyright="© 2026 KAYONGO BEATZ. All rights reserved."
+          copyright="© 2026 LISBON GLASS. All rights reserved."
           wordmark={[
-            "KAYONGO",
-            "BEATZ"
+            "LISBON",
+            "GLASS"
           ]}
         />
       </footer>

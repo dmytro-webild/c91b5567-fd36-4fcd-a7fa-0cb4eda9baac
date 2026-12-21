@@ -25,10 +25,10 @@ export default function HomePage() {
         <HeroGlassCube
           titleLines={[
             {
-              text: "High Quality beats"
+              text: "High Quality Beats"
             },
             {
-              text: "for producers"
+              text: "For your Projects"
             }
           ]}
           primaryButton={{
@@ -46,8 +46,8 @@ export default function HomePage() {
 
       <div id="services" data-webild-section="ServicesGlassFacets" data-webild-section-id="ServicesGlassFacets-1" data-section="services">
         <ServicesGlassFacets
-          tag="NEW RELEASES"
-          title="Curated Sound Design"
+          tag="New Releases"
+          title=""
           description="Discover fresh, high-demand beats added daily to our collection."
           items={[
             {

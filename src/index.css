@@ -10,14 +10,14 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #d4af37;
-  --primary-cta-text: #0a0a0a;
-  --secondary-cta: #1a1a1a;
-  --background-accent: #d4af37;
+  --primary-cta: #f3f4ed;
+  --primary-cta-text: #000503;
+  --secondary-cta: #000b07;
+  --background-accent: #4fe08f;
 
-  --background: #0a0a0a;
-  --foreground: #f5e6ca;
-  --card: #141412;
+  --background: #000503;
+  --foreground: #f3f4ed;
+  --card: #001009;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,26 +25,26 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--foreground);
-  --muted: color-mix(in srgb, var(--card) 85%, var(--background));
-  --muted-foreground: color-mix(in srgb, var(--foreground) 62%, var(--background));
+  --muted: #000d08;
+  --muted-foreground: #979994;
   --accent: var(--background-accent);
   --accent-foreground: var(--background);
-  --deep: #050505;
+  --deep: #000302;
   --deep-foreground: var(--foreground);
   --destructive: #ff6b5b;
   --destructive-foreground: var(--background);
-  --border: color-mix(in srgb, var(--foreground) 15%, var(--background));
+  --border: #242926;
   --input: var(--border);
   --ring: var(--primary-cta);
   --hairline: color-mix(in srgb, var(--foreground) 13%, transparent);
 
-  --glow-deep: oklch(from var(--accent) calc(l * 0.405) calc(c * 0.68) calc(h - 24));
-  --glow-mid: oklch(from var(--accent) calc(l * 0.79) calc(c * 1.25) calc(h - 21));
-  --glow-low: oklch(from var(--accent) min(calc(l + 0.07), 0.95) calc(c * 0.86) calc(h + 18));
-  --glow-floor: oklch(from var(--accent) min(calc(l + 0.18), 0.97) calc(c * 0.48) calc(h + 35));
-  --glass-tint: oklch(from var(--accent) calc(l * 0.62) calc(c * 1.06) calc(h - 24));
+  --glow-deep: #013a22;
+  --glow-mid: #079a52;
+  --glow-low: #5fe39a;
+  --glow-floor: #d8ffe8;
+  --glass-tint: #067a40;
   --glass-glow: var(--accent);
-  --glass-sky: color-mix(in srgb, var(--glow-deep) 25%, var(--background));
+  --glass-sky: #01200f;
 
   --font-heading: "Syne", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;

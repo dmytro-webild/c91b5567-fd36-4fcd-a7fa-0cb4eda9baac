@@ -53,7 +53,7 @@ export default function HomePage() {
             {
               title: "Midnight City",
               description: "Dark trap, 140 BPM, Key: F Minor",
-              imageSrc: "https://img.b2bpic.net/free-photo/laptop-screen-showing-interface-music-program-working-with-sound_169016-21013.jpg",
+              imageSrc: "https://images.pexels.com/photos/28539681/pexels-photo-28539681.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=28539681",
               imageAlt: "Laptop screen showing the interface of a music program working with sound",
               href: "#pricing",
               linkText: "Explore License"
@@ -61,7 +61,7 @@ export default function HomePage() {
             {
               title: "Golden Hour",
               description: "Lo-fi soulful, 90 BPM, Key: C# Major",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-music-production-set-midi-mixer-control-piano-keyboard-tablet-laptop-black-dj-headphones-with-leather-earpad_346278-202.jpg",
+              imageSrc: "https://images.pexels.com/photos/5650531/pexels-photo-5650531.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=5650531",
               imageAlt: "Top view of music production set midi mixer control, piano keyboard, tablet, laptop and black dj headphones with leather earpad",
               href: "#pricing",
               linkText: "Explore License"
@@ -69,7 +69,7 @@ export default function HomePage() {
             {
               title: "Neon Pulse",
               description: "Hyperpop, 160 BPM, Key: A Minor",
-              imageSrc: "https://img.b2bpic.net/free-photo/electronic-musical-instrument-audio-mixer-sound-equalizer-analog-modular-synthesizer_1381-4.jpg",
+              imageSrc: "https://images.pexels.com/photos/15396453/pexels-photo-15396453.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=15396453",
               imageAlt: "Electronic musical instrument or audio mixer or sound equalizer (analog modular synthesizer)",
               href: "#pricing",
               linkText: "Explore License"

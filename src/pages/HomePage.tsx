@@ -36,9 +36,9 @@ export default function HomePage() {
             href: "#services"
           }}
           tag="Premium Beats"
-          statement="Cinematic audio for visionary artists."
+          statement=""
           label="Kayongo Beatz"
-          description="Exclusive instrumental tracks crafted for recording artists and video creators."
+          description="Exclusive instrumental tracks crafted for recording artists and creators."
           shape="ring"
           introDelay={1.3}
         />

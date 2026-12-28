@@ -34,7 +34,7 @@ export default function HomePage() {
             text: "Explore Beats",
             href: "#services"
           }}
-          tag="Premium Beats"
+          tag="Featured | Beats"
           statement=""
           label="Kayongo Beatz"
           description="Exclusive instrumental tracks crafted for recording artists and creators."
@@ -74,12 +74,12 @@ export default function HomePage() {
               linkText: "Beat Buy out License"
             },
             {
-              title: "COLLABED BEATS",
+              title: "FEATURED BEATS ",
               description: "CATALOGUE",
               imageSrc: "https://img.b2bpic.net/free-photo/cozy-loft-style-illuminated-apartment-with-modern-home-office_482257-126413.jpg",
               imageAlt: "Cozy loft style illuminated apartment with a modern home office",
               href: "#pricing",
-              linkText: "Collabed Beat License"
+              linkText: "Featured Beats License"
             }
           ]}
         />

@@ -38,7 +38,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterGlowWordmark
           brand="KAYONGO BEATZ"
-          note="High-quality, cinematic music beats and sound kits crafted for modern producers and recording artists."
+          note="High-quality Beats and sounds crafted for modern production"
           columns={[
             {
               title: "Catalog",

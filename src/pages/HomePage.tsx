@@ -37,7 +37,7 @@ export default function HomePage() {
           tag="Featured | Beats"
           statement=""
           label="Kayongo Beatz"
-          description="Exclusive instrumental tracks crafted for recording artists and creators."
+          description="Exclusive Beats | Instrumentals crafted for recording artists and creators."
           shape="ring"
           introDelay={1.3}
         />

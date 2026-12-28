@@ -1,7 +1,6 @@
 import HeroGlassCube from "@/components/sections/hero/HeroGlassCube";
 import ServicesGlassFacets from "@/components/sections/features/ServicesGlassFacets";
 import PricingGlassColumns from "@/components/sections/pricing/PricingGlassColumns";
-import TestimonialGlassQuotes from "@/components/sections/testimonial/TestimonialGlassQuotes";
 import FaqCrossAccordion from "@/components/sections/faq/FaqCrossAccordion";
 import ContactGlassForm from "@/components/sections/contact/ContactGlassForm";
 import FacetGlowBackdrop from "@/components/kit/FacetGlowBackdrop";
@@ -138,43 +137,6 @@ export default function HomePage() {
                 text: "Inquire License",
                 href: "#contact"
               }
-            }
-          ]}
-        />
-      </div>
-
-      <div id="testimonial" data-webild-section="TestimonialGlassQuotes" data-webild-section-id="TestimonialGlassQuotes-1" data-section="testimonial">
-        <TestimonialGlassQuotes
-          tag="PRODUCER VOICES"
-          title="Trusted by Brands and Artists "
-          items={[
-            {
-              quote: "AuraBeats is my go-to. The sonic clarity makes mixing so much easier, and the variety is perfect for my sound.",
-              name: "Jordan S.",
-              role: "Recording Artist",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-man-playing-drums-wearing-headphones_23-2148366436.jpg",
-              imageAlt: "Side view man playing drums and wearing headphones"
-            },
-            {
-              quote: "The licensing process is effortless and clear. Every track comes with studio-ready stems that instantly elevate my film score projects.",
-              name: "Abigail Morales",
-              role: "Film Composer",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-beautiful-woman-posing-with-headphones_158595-3890.jpg",
-              imageAlt: "Portrait beautiful woman posing with headphones"
-            },
-            {
-              quote: "Finding high quality beats with distinct mood tags saved me hours during production. The exclusive stems are completely top tier.",
-              name: "Kevin Fletcher",
-              role: "Music Producer",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-man-working-studio_23-2150232120.jpg",
-              imageAlt: "Side view man working in studio"
-            },
-            {
-              quote: "The warmth and punch in these High Quality beats are unmatched. Having full stem access makes vocal arrangement seamless.",
-              name: "Jessica Turner",
-              role: "Vocalist",
-              imageSrc: "https://img.b2bpic.net/free-photo/pretty-female-singer-listening-sound-headphones-happily-recording-new-song-professional-recording-studio_574295-1755.jpg",
-              imageAlt: "Pretty female singer listening sound in headphones happily recording new song in professional recording studio"
             }
           ]}
         />

@@ -24,10 +24,10 @@ export default function HomePage() {
         <HeroGlassCube
           titleLines={[
             {
-              text: "HIGH QUALITY"
+              text: "FIND YOUR SOUND"
             },
             {
-              text: "BEATS 4 YOU "
+              text: "Create Your Moment."
             }
           ]}
           primaryButton={{

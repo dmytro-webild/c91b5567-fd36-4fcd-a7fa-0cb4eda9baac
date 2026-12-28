@@ -61,10 +61,6 @@ export default function Layout() {
               title: "Support",
               links: [
                 {
-                  text: "Producer Reviews",
-                  href: "#testimonial"
-                },
-                {
                   text: "Licensing FAQ",
                   href: "#faq"
                 },

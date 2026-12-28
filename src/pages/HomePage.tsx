@@ -51,36 +51,36 @@ export default function HomePage() {
           description="Discover fresh, high-demand beats added daily to our collection."
           items={[
             {
-              title: "Midnight City",
-              description: "Dark trap, 140 BPM, Key: F Minor",
+              title: "NON - EXCLUSIVE BEATS",
+              description: "CATALOGUE",
               imageSrc: "https://images.pexels.com/photos/28539681/pexels-photo-28539681.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=28539681",
               imageAlt: "Laptop screen showing the interface of a music program working with sound",
               href: "#pricing",
-              linkText: "Explore License"
+              linkText: "Non Exclusive  License"
             },
             {
-              title: "Golden Hour",
-              description: "Lo-fi soulful, 90 BPM, Key: C# Major",
+              title: "EXCLUSIVE BEATS",
+              description: "CATALOGUE",
               imageSrc: "https://images.pexels.com/photos/5650531/pexels-photo-5650531.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=5650531",
               imageAlt: "Top view of music production set midi mixer control, piano keyboard, tablet, laptop and black dj headphones with leather earpad",
               href: "#pricing",
-              linkText: "Explore License"
+              linkText: "Exclusive License"
             },
             {
-              title: "Neon Pulse",
-              description: "Hyperpop, 160 BPM, Key: A Minor",
+              title: "BEAT-BUY OUT",
+              description: "CATALOGUE",
               imageSrc: "https://images.pexels.com/photos/15396453/pexels-photo-15396453.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=15396453",
               imageAlt: "Electronic musical instrument or audio mixer or sound equalizer (analog modular synthesizer)",
               href: "#pricing",
-              linkText: "Explore License"
+              linkText: "Beat Buy out License"
             },
             {
-              title: "Deep Ocean",
-              description: "Ambient drift, 85 BPM, Key: Eb Minor",
+              title: "COLLABED BEATS",
+              description: "CATALOGUE",
               imageSrc: "https://img.b2bpic.net/free-photo/cozy-loft-style-illuminated-apartment-with-modern-home-office_482257-126413.jpg",
               imageAlt: "Cozy loft style illuminated apartment with a modern home office",
               href: "#pricing",
-              linkText: "Explore License"
+              linkText: "Collabed Beat License"
             }
           ]}
         />
@@ -98,7 +98,7 @@ export default function HomePage() {
               period: "",
               description: "Basic license suited for independent music producers and recording artists.",
               features: [
-                "MP3 & WAV files",
+                "MP3",
                 "Standard commercial rights",
                 "Personal project usage"
               ],
@@ -131,7 +131,7 @@ export default function HomePage() {
               features: [
                 "Complete master ownership",
                 "Exclusive global rights",
-                "Priority support",
+                "",
                 "Full legal documentation"
               ],
               button: {
@@ -146,7 +146,7 @@ export default function HomePage() {
       <div id="testimonial" data-webild-section="TestimonialGlassQuotes" data-webild-section-id="TestimonialGlassQuotes-1" data-section="testimonial">
         <TestimonialGlassQuotes
           tag="PRODUCER VOICES"
-          title="Trusted by Artists and Film Composers"
+          title="Trusted by Brands and Artists "
           items={[
             {
               quote: "AuraBeats is my go-to. The sonic clarity makes mixing so much easier, and the variety is perfect for my sound.",
